@@ -4,14 +4,14 @@ refer to: [https://github.com/appacademy/bluebird/wiki/mvp-list](https://github.
 
 1. **Hosting on Heroku**
 
-2. **User auth **
+2. **User auth**
 
-3. **Feeds **
+3. **Feeds**
 
-4. **Sources **
+4. **Sources**
 
-5. **Articles **
+5. **Articles**
 
-6. **Reads **
+6. **Reads**
 
-7. **Production README **
+7. **Production README**
