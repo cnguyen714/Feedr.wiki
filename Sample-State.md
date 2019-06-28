@@ -77,6 +77,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    signupForm: ["Password cannot be blank"],
     feedForm: ["Feed name cannot be blank"],
     sourceForm: ["This feed is already following this source"],
   },
