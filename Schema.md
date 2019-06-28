@@ -18,10 +18,11 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null, indexed     |
-| `user_id`    | integer   | not null              |
+| `user_id`    | integer   | not null, indexed, foreign key  |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 * index on `name`
+* index on `user_id`
 
 ## `sources`
 | column name   | data type | details               |
