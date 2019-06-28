@@ -58,13 +58,13 @@
 | `body`      | string    | not null, indexed     |
 | `article_url`| string    | not null, indexed, unique              |
 | `image_url` | string    |                       |
-| `feed_id`   | integer   | not null, indexed, foreign key |
+| `source_id`   | integer   | not null, indexed, foreign key |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 * index on `title`
 * index on `body`
-* index on `article_url, unique: true`
-* index on `feed_id`
+* index on `source_url, unique: true`
+* index on `source_id`
 
 
 ## `reads`
