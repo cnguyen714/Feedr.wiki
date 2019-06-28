@@ -45,7 +45,7 @@
 | `body`      | string    | not null, indexed     |
 | `article_url`       | string    | not null              |
 | `image_url` | string    |                       |
-| `feed_id`   | integer   | not null, foreign_key |
+| `feed_id`   | integer   | not null, foreign key |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 * index on `title`
