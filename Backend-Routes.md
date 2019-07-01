@@ -1,1 +1,29 @@
-Pending
+# HTML
+* `GET /` - `StaticPagesController#root`
+
+# API Endpoints
+## `users`
+* `POST /api/users` - sign up 
+
+## `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+## `feeds`
+* `GET /api/feeds` - returns a user's feeds and corresponding sources 
+* `POST /api/feeds` - creates a new owned feed
+* `PATCH /api/feeds/:id` - edit an owned feed (e.g. add a source)
+* `DELETE /api/feeds/:id` - removes an owned feed
+
+## `discover`
+* `GET /api/discover/:topic` - returns relevant sources filtered by topic
+
+## `sources`
+* `GET /api/source` - returns a source and corresponding articles 
+
+## `articles`
+* `GET /api/articles/:id` - returns an article
+
+## `reads`
+* `POST /api/articles/:id/read` - marks an article as read
+* `DELETE /api/articles/:id/read` - marks an article as unread
