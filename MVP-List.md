@@ -14,7 +14,7 @@ refer to: [https://github.com/appacademy/bluebird/wiki/mvp-list](https://github.
 * Logged in users can view their feeds
 
 ### 4. Sources (2 days)
-* Logged in users can view and explore sources
+* Logged in users can view, explore, and search sources
 * Logged in users can add sources to their feeds or define their own sources from RSS feeds
 
 ### 5. Articles (1 day)
