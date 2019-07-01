@@ -10,7 +10,7 @@ The following routes, defined in `App`, will render main components between `Nav
 
 * `/` exact, when logged out
 	* `Splash` 
-* `/` exact, when logged in
+* `/` when logged in
 	* `FeedsSidebar`
 		* `FeedsList`
 * `/login`
