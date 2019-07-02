@@ -1,7 +1,6 @@
-Welcome to the feedly_clone wiki! 
-Name is pending.
+Welcome to the Feedr wiki! A feedly clone. 
 
-# ~~Feedly~~ Design Documents
+# Feedr Design Documents
 Live Link
 * [MVP List](https://github.com/cnguyen714/feedly_clone/wiki/MVP-List)
 * [Schema](https://github.com/cnguyen714/feedly_clone/wiki/Schema)
