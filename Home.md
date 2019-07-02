@@ -1,4 +1,4 @@
-Welcome to the Feedr wiki! A feedly clone. 
+Welcome to the Feedr wiki! A [Feedly](https://feedly.com/) clone. 
 
 # Feedr Design Documents
 Live Link
