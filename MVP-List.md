@@ -1,4 +1,4 @@
-Name Pending, a Feedly clone, is a web application for aggregating and displaying a users subscribed RSS feeds. It also provides some feed exploration, so the user can find new feeds if they are unfamiliar with RSS. This app is built using Rails and Ruby.
+Feedr, a Feedly clone, is a web application for aggregating and displaying a users subscribed RSS feeds. It also provides some feed exploration, so the user can find new feeds if they are unfamiliar with RSS. This app is built using Rails and Ruby.
 
 refer to: [https://github.com/appacademy/bluebird/wiki/mvp-list](https://github.com/appacademy/bluebird/wiki/mvp-list)
 
