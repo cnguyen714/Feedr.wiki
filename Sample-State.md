@@ -6,14 +6,14 @@
         id: 14,
         username: "mallow",
         email: "mallow@gmail.com",
-        feedIds: [3],
+        subscribedFeeds: [3],
         readArticles: [52, 105]
       },
       36: {
         id: 36,
         username: "luigi",
         email: "weegee@hotmail.com",
-        feedIds: [8],
+        subscribedFeeds: [8],
         readArticles: [105]
       }
     },
