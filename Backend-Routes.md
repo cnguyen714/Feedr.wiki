@@ -12,8 +12,8 @@
 ## `feeds`
 * `GET /api/feeds` - returns a user's feeds and corresponding sources 
 * `POST /api/feeds` - creates a new owned feed
-* `PATCH /api/feeds/:id` - edit an owned feed (e.g. add a source)
-* `DELETE /api/feeds/:id` - removes an owned feed
+* `PATCH /api/feeds/:feed_id` - edit an owned feed (e.g. add a source)
+* `DELETE /api/feeds/:feed_id` - removes an owned feed
 
 ## `discover`
 * `GET /api/discover/:topic` - returns relevant sources filtered by topic
@@ -22,8 +22,8 @@
 * `GET /api/source` - returns a source and corresponding articles 
 
 ## `articles`
-* `GET /api/articles/:id` - returns an article
+* `GET /api/articles/:article_id` - returns an article
 
 ## `reads`
-* `POST /api/articles/:id/read` - marks an article as read
-* `DELETE /api/articles/:id/read` - marks an article as unread
+* `POST /api/articles/:article_id/read` - marks an article as read
+* `DELETE /api/articles/:article_id/read` - marks an article as unread
