@@ -30,7 +30,7 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed, unique   |
 | `description` | string    |                       |
-| `source_url`  | string    | not null              |
+| `source_url`  | string    |                       |
 | `rss_url`     | string    | not null, indexed, unique      |
 | `icon_url`    | string    |                       |
 | `created_at`  | datetime  | not null              |
