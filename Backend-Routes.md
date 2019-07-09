@@ -20,7 +20,7 @@
 * `GET /api/discover/:topic` - returns relevant sources filtered by topic
 
 ## `sources`
-* `GET /api/source` - returns a source and corresponding articles 
+* `GET /api/source/:source_id` - returns a source and corresponding articles 
 
 ## `articles`
 * `GET /api/articles/:article_id` - returns an article
