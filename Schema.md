@@ -42,11 +42,11 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, foreign key, indexed |
+| `feed_id`    | integer   | not null, foreign key, indexed |
 | `source_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `user_id`
+* index on `feed_id`
 * index on `source_id`
 * index on `[user_id, source_id], unique: true`
 
