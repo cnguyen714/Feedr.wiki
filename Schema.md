@@ -48,7 +48,7 @@
 | `updated_at` | datetime  | not null                       |
 * index on `feed_id`
 * index on `source_id`
-* index on `[user_id, source_id], unique: true`
+* index on `[feed_id, source_id], unique: true`
 
 ## `articles`
 | column name | data type | details               |
@@ -59,6 +59,7 @@
 | `article_url`| string    | not null, indexed, unique              |
 | `image_url` | string    |                       |
 | `source_id`   | integer   | not null, indexed, foreign key |
+| `published_at` | integer | not null
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 * index on `title`
